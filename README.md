@@ -1,0 +1,2 @@
+# LANDSLIDE-PREDICTION-USING-MACHINE-LEARNING-AND-DEEP-LEARNING
+This project develops a supervised binary classification workflow to predict the target variable Label from environmental, terrain, soil, land-cover and monitoring-related numerical features. The supplied dataset contains 9,864 records and 35 columns: 34 predictor features and one target column. Six classification approaches are implemented: 
